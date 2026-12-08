@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Eco-Machine Monitor",
+  "description": "AI-driven monitoring for post-mining water quality, providing filter recommendations and real-time IoT pump performance tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
